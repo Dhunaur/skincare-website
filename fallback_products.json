@@ -1,0 +1,107 @@
+[
+  {
+    "id": 101,
+    "name": "COSRX Advanced Snail 96 Mucin Power Essence (100ml)",
+    "description": "The COSRX Advanced Snail 96 Mucin Power Essence nourishes, repairs, and revitalizes the skin.",
+    "price": 13.99,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/cosrx/1023400/0/_FSEt-rqbn-rp1_vkyOV9-8809416470009_1.jpg"
+  },
+  {
+    "id": 102,
+    "name": "COSRX Advanced Snail 92 All In One Cream (100g)",
+    "description": "The COSRX Advanced Snail 92 All In One Cream (100ml) helps to protect the skin from moisture loss while improving skin elasticity making it suitable to be used by age group 20 years & above.",
+    "price": 14.49,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/cosrx/1023399/0/AaU1NHqObS-zMW5sT96vH-8809416470016_1.jpg"
+  },
+  {
+    "id": 103,
+    "name": "Beauty of Joseon Glow Deep Rice + Arbutin Serum (30 ml)",
+    "description": "Beauty of Joseon Glow Deep Rice + Arbutin Serum (30 ml) is a lightweight brightening serum that hydrates and evens skin tone. Formulated with rice extract and arbutin, it helps reduce dark spots and gives your skin a natural, radiant glow",
+    "price": 12.49,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1143210/ufqxHPl0FZ-1143210-1.jpg"
+  },
+  {
+    "id": 104,
+    "name": "Beauty of Joseon Relief Sun : Rice + Probiotics With SPF 50+ PA++++ (50 ml)",
+    "description": "lightweight sunscreen that protects skin from harmful UV rays while calming and nourishing with rice extract and probiotics. It leaves a smooth, non-greasy finish ideal for daily use",
+    "price": 13.09,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1143221/IOIy0WEMcs-1143221-1.jpg"
+  },
+  {
+    "id": 105,
+    "name": "Beauty of Joseon Matte Sun Stick Mugwort + Camelia With SPF 50 PA++++ (18 g)",
+    "description": "Can apply over and over,lightweight sunscreen that protects skin from harmful UV rays while calming and nourishing with rice extract and probiotics. It leaves a smooth, non-greasy finish ideal for daily use",
+    "price": 13.09,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1143216/pEY1tAeoGrR-1143216-1.jpg"
+  },
+  {
+    "id": 106,
+    "name": "Madagascar Centella Tone Brightening Capsule Ampoule (50 ml)",
+    "description": "C lightweight serum that brightens and evens skin tone while soothing with centella asiatica extract.",
+    "price": 13.09,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1170561/sCATIuzsW-1170561_1.jpg"
+  },
+  {
+    "id": 107,
+    "name": "TIRTIR Ceramic Milk Ampoule (30 ml)",
+    "description": "TIRTIR Ceramic Milk Ampoule (30 ml) is a hydrating, vegan serum that nourishes and strengthens the skin barrier for a radiant, dewy glow.",
+    "price": 13.09,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1157783/O4_84pQ47u-1157783_1.jpg"
+  },
+  {
+    "id": 108,
+    "name": "Axis-Y Dark Spot Correcting Glow Serum (50 ml)",
+    "description": "Axis-Y Dark Spot Correcting Glow Serum (50 ml) brightens skin and reduces dark spots with 5% niacinamide while soothing and moisturizing.",
+    "price": 13.09,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1162044/ND8AYYWRZE-1162044-1.jpg"
+  },
+  {
+    "id": 109,
+    "name": "The Ordinary Glycolic Acid 7% Toning Solution (240 ml)",
+    "description": "water-based exfoliating toner that gently removes dead skin cells to improve skin texture, radiance, and clarity. Formulated with 7% glycolic acid, it helps brighten the complexion and reduce the appearance of fine lines and uneven skin tone.",
+    "price": 13.09,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1154583/qinvcAEdW-1154583_1.jpg"
+  },
+  {
+    "id": 110,
+    "name": "The Ordinary AHA 30% + BHA 2% Peeling Solution (30 ml)",
+    "description": "potent exfoliating mask that improves skin texture, unclogs pores, and brightens tone using glycolic, lactic, and salicylic acids.",
+    "price": 13.09,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1154578/XYFcPB3QqH-1154578_1.jpg"
+  },
+  {
+    "id": 111,
+    "name": "Laneige Water Bank Blue Hyaluronic Mini Cream Moisturizer (20 ml)",
+    "description": "This lush, dewy, hydrating cream is infused with micro-sized, fast-absorbing blue hyaluronic acid that delivers deep, long-lasting hydration to the skin for up to 100 hours.",
+    "price": 13.09,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1143603/NvYeLXNTyph-1143603_1.jpg"
+  },
+  {
+    "id": 112,
+    "name": "Laneige Lip Sleeping Mask - Berry (8 g)",
+    "description": "This nourishing overnight lip mask is infused with a watermelon fruit complex, vitamin C, and coconut oil to deeply condition and moisturize the lips, leaving them soft and smooth. Also, this LANEIGE lip sleeping mask reduces lip wrinkles and exudes a pleasant scent that soothes the senses.",
+    "price": 13.09,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1143612/ykRUkL96z-1143612_1.jpg"
+  },
+  {
+    "id": 113,
+    "name": "Laneige Lip Glowy Balm - Berry (10 g)",
+    "description": "This lightweight, moisturizing lip balm is infused with murumuru butter and shea butter to provide intense hydration and lock in moisture for longer to soften chapped lips. Also, this LANEIGE tinted lip balm gives the lips a glossy tint that lasts all day.",
+    "price": 13.09,
+    "image_url": "https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1144285/N-rybZ6abZW-1144285_1.jpg"
+  },
+  {
+    "id": 114,
+    "name": "Hyphen Oil Control Daily Exfoliating Cleanser 2% AHA + BHA Salicylic Acid Face Wash For Oily Skin & Acne (100ml)",
+    "description": "Hyphen Oil Control Daily Exfoliating Cleanser (100 ml) is a gentle, soap-free face wash formulated with 2% AHA + BHA and 2% niacinamide to exfoliate, unclog pores, and control excess oil, leaving skin refreshed and balanced.",
+    "price": 13.09,
+    "image_url": "https://images-static.nykaa.com/media/catalog/product/8/d/8dd32caHYPHE00000018_1.jpg?tr=w-344,h-344,cm-pad_resize"
+  },
+  {
+    "id": 115,
+    "name": "2% KOJIC & 1% GLYCOLIC ACID PIGMENTATION CORRECTOR DAILY GLOW CREAM",
+    "description": "lightweight, fragrance-free moisturizer that targets dark spots, pigmentation, and uneven skin tone while providing deep hydration. Formulated with 2% kojic acid, 1% glycolic acid, licorice extract, and ceramides, it gently exfoliates, brightens, and strengthens the skin barrier, making it suitable for all skin types",
+    "price": 13.09,
+    "image_url": "https://media6.ppl-media.com//tr:h-750,w-750,c-at_max,dpr-2,q-40/static/img/product/382817/hyphen-pigmentation-corrector-daily-cream-50gm_1_display_1721370693_1f47e568.jpg"
+  }
+]
